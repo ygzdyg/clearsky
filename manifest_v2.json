@@ -1,0 +1,35 @@
+{
+  "item": {
+    "id": "979809304177",
+    "restype": "watchface",
+    "name": "净空",
+    "description": "卸载某些快应用或表盘后，空间没有回来，米环管理也不显示缓存垃圾？\n来试试净空，清理范围比米环管理大，清的也更多\n如还是无法清掉部分垃圾请恢复出厂设置\n清理范围（12 项）：\n/data/mass/tmp 应用暂存\n/data/mass/cache 应用缓存\n/data/quickapp/tmp 快应用暂存\n/data/quickapp/cache 快应用缓存\n/data/app/cache 组件缓存\n/data/tmp 系统暂存\n/data/cache 系统缓存\n/data/log 运行日志\n/log 系统日志\n/tmp/temporary.db 临时数据库\n/data/persist.db.bk 旧库备份\n/data/media_manage_data.bin 媒体管理数据",
+    "preview": [
+      "media/preview_idle.png",
+      "media/preview_running.png",
+      "media/preview_done.png"
+    ],
+    "icon": "media/icon.webp",
+    "cover": "media/fm.jpg",
+    "author": [
+      {
+        "name": "ygzdyg",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10nfc": {
+      "version": "0.0.0",
+      "file_name": "downloads/clean_airspace.face",
+      "versionCode": 0
+    },
+    "xmb10": {
+      "version": "0.0.0",
+      "file_name": "downloads/clean_airspace.face",
+      "versionCode": 0
+    }
+  },
+  "ext": {}
+}
