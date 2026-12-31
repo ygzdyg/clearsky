@@ -56,28 +56,6 @@
         }
       ]
     },
-    "xmb11": {
-      "version": "1.0.1",
-      "file_name": "downloads/clean_residue手环11.face",
-      "versionCode": 65537,
-      "updatelogs": [
-        {
-          "version": "1.0.1",
-          "content": "修复读写问题"
-        }
-      ]
-    },
-    "xmb11nfc": {
-      "version": "1.0.1",
-      "file_name": "downloads/clean_residue手环11.face",
-      "versionCode": 65537,
-      "updatelogs": [
-        {
-          "version": "1.0.1",
-          "content": "修复读写问题"
-        }
-      ]
-    },
     "xmb9p": {
       "version": "1.0.1",
       "file_name": "downloads/clean_residue手环9Pro.face",
