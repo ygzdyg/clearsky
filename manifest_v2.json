@@ -3,14 +3,12 @@
     "id": "979809304177",
     "restype": "watchface",
     "name": "净空",
-    "description": "卸载某些快应用或表盘后，空间没有回来，米环管理也不显示缓存垃圾？\n来试试净空，清理范围比米环管理大，清的也更多\n如还是无法清掉部分垃圾请恢复出厂设置\n清理范围（12 项）：\n/data/mass/tmp 应用暂存\n/data/mass/cache 应用缓存\n/data/quickapp/tmp 快应用暂存\n/data/quickapp/cache 快应用缓存\n/data/app/cache 组件缓存\n/data/tmp 系统暂存\n/data/cache 系统缓存\n/data/log 运行日志\n/log 系统日志\n/tmp/temporary.db 临时数据库\n/data/persist.db.bk 旧库备份\n/data/media_manage_data.bin 媒体管理数据",
+    "description": "卸载某些快应用或表盘后，空间没有回来，米环管理也不显示缓存垃圾？\n来试试净空，清理范围比米环管理大，清的也更多\n20 项空间清理，清的更彻底\n暂不支持小米手环 11 系列",
     "preview": [
-      "media/pv.webp",
-      "media/preview_idle new.png",
-      "media/preview_running new.png",
-      "media/preview_done new.png",
-      "media/preview_idle rm.png",
-      "media/preview_idle9p.png"
+      "media/fm3.webp",
+      "media/preview_capsule_idle.png",
+      "media/preview_capsule_running.png",
+      "media/preview_capsule_done.png"
     ],
     "icon": "media/icon.webp",
     "cover": "media/fm2.png",
@@ -24,10 +22,14 @@
   "links": [],
   "downloads": {
     "xmb10nfc": {
-      "version": "1.1.0",
-      "file_name": "downloads/clean_residue MIband10.face",
-      "versionCode": 65792,
+      "version": "1.2.0",
+      "file_name": "downloads/clean_residue手环10.face",
+      "versionCode": 66048,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "新增到 20 项空间清理"
+        },
         {
           "version": "1.1.0",
           "content": "能看清了多少 mb 了"
@@ -35,10 +37,14 @@
       ]
     },
     "xmb10": {
-      "version": "1.1.0",
-      "file_name": "downloads/clean_residue MIband10.face",
-      "versionCode": 65792,
+      "version": "1.2.0",
+      "file_name": "downloads/clean_residue手环10.face",
+      "versionCode": 66048,
       "updatelogs": [
+        {
+          "version": "1.2.0",
+          "content": "新增到 20 项空间清理"
+        },
         {
           "version": "1.1.0",
           "content": "能看清了多少 mb 了"
@@ -46,10 +52,14 @@
       ]
     },
     "xmrw6": {
-      "version": "1.0.1",
+      "version": "1.1.0",
       "file_name": "downloads/clean_residue红米Watch6.face",
-      "versionCode": 65537,
+      "versionCode": 65792,
       "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "新增到 20 项空间清理"
+        },
         {
           "version": "1.0.1",
           "content": "修复表盘切换界面显示异常"
@@ -57,10 +67,14 @@
       ]
     },
     "xmb9p": {
-      "version": "1.0.1",
+      "version": "1.1.0",
       "file_name": "downloads/clean_residue手环9Pro.face",
-      "versionCode": 65537,
+      "versionCode": 65792,
       "updatelogs": [
+        {
+          "version": "1.1.0",
+          "content": "新增到 20 项空间清理"
+        },
         {
           "version": "1.0.1",
           "content": "修复切换界面及错位问题"
